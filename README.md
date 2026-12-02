@@ -1,0 +1,3 @@
+# TaskMaster API
+
+TaskMaster is a secure RESTful API built to power a productivity application with user account management, project organization, and task management. Developed with Node.js and Express, the backend implements authentication and authorization to protect user data and manage access to resources. This capstone project brings together backend development concepts, reusable code patterns, and the DRY (Don’t Repeat Yourself) principle to create a scalable and functional API.

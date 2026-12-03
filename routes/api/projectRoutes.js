@@ -1,3 +1,4 @@
+import Task from '../../models/Task.js';
 import express from 'express';
 import Project from '../../models/Project.js';
 import { authMiddleware } from '../../utils/auth.js';
@@ -23,7 +24,8 @@ res.json(await project.save());
 });
 router.delete('/:id', async (req, res) => {
 const project = await findOwnedProject(req.params.id, req.user._id);
-await project.deleteOne();
+
+await Task.deleteMany({ project: project._id });await project.deleteOne();
 res.json({ message: 'Project deleted.' });
 });
 export default router;
